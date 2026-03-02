@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.nav{
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+}
+
+/* .section{
+    background-color: lightgreen;
+    
+} */
+
+
+p{
+    padding: 20px 0;
+}
+
+
+img{
+   
+    width: 100%;
+}
